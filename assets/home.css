@@ -96,7 +96,7 @@ footer{display:flex;flex-wrap:wrap;gap:8px 26px;padding-block:28px;font-size:16p
  @keyframes slide{from{transform:translateX(18%)}to{transform:translateX(0)}}
  @keyframes fadeold{from{color:#000}to{color:#767676}}
  @keyframes breathe{from{transform:scale(1)}to{transform:scale(1.035)}}
- .toron h2,.memory h2,.radio h2,.make h2,.print h2,.next h2,.why h2{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+ .toron h2,.memory h2,.radio h2,.make h2,.print h2,.now h2,.next h2,.why h2{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
  .toron{overflow:hidden}.toron .big{overflow:hidden}.toron .big img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
  .toron .steps{animation:rise linear both;animation-timeline:view();animation-range:entry 10% entry 90%}
  .cycle li{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
@@ -168,3 +168,9 @@ main section{scroll-margin-top:0}main h2{font-size:clamp(50px,9.4vw,176px);line-
 .hero h1 span{white-space:nowrap}
 .make .vs>div{display:flex;flex-direction:column}.make .vs figure{margin-top:auto;padding-top:clamp(28px,3vw,52px)}.make .vs figure img{width:100%}.make .vs figcaption{font-size:clamp(18px,1.55vw,24px)}
 @media(max-width:900px){.hero h1{font-size:min(19.6vw,160px)}}
+
+/* Home: one material, four jobs; the work now */
+.light.why{padding-bottom:0;min-height:0}.why .jump{grid-template-columns:repeat(4,minmax(0,1fr));margin:clamp(56px,8vw,140px) calc(var(--edge)*-1) 0}.jump .dark{background:#1b1b1b;color:#fff}
+.now h2{font-size:clamp(54px,11.6vw,218px);line-height:.88;max-width:7.4em}
+.now .text{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 5vw;margin-top:clamp(36px,5vw,80px);font-size:clamp(20px,1.9vw,29px);line-height:1.32;font-weight:500}.now .text p+p{margin:0}
+@media(max-width:900px){.why .jump{grid-template-columns:repeat(2,minmax(0,1fr))}.now .text{grid-template-columns:minmax(0,1fr)}}
