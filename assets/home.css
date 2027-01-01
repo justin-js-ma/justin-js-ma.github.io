@@ -86,3 +86,25 @@ footer{display:flex;flex-wrap:wrap;gap:8px 26px;padding-block:28px;font-size:16p
  .papers li a{grid-template-columns:minmax(0,1fr)}footer span{margin-left:0;width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Scroll motion for the research sections. Chrome and Edge only; other browsers show the still page. */
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+ @keyframes rise{from{opacity:0;transform:translateY(64px)}to{opacity:1;transform:none}}
+ @keyframes settle{from{transform:scale(1.18)}to{transform:scale(1)}}
+ @keyframes drift{from{transform:translateY(-4%) scale(1.08)}to{transform:translateY(4%) scale(1.08)}}
+ @keyframes slide{from{transform:translateX(18%)}to{transform:translateX(0)}}
+ @keyframes fadeold{from{color:#000}to{color:#767676}}
+ @keyframes breathe{from{transform:scale(1)}to{transform:scale(1.035)}}
+ .toron h2,.memory h2,.radio h2,.make h2,.print h2,.next h2,.why h2{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+ .toron .big{overflow:hidden}.toron .big img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
+ .toron .steps{animation:rise linear both;animation-timeline:view();animation-range:entry 10% entry 90%}
+ .states li:not(.h){animation:rise linear both;animation-timeline:view()}
+ .states li:nth-child(2){animation-range:entry 0% entry 60%}.states li:nth-child(3){animation-range:entry 20% entry 80%}.states li:nth-child(4){animation-range:entry 40% entry 100%}
+ .radio{overflow:hidden}.radio>img{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+ .make .old ol li{animation:fadeold linear both;animation-timeline:view();animation-range:entry 60% cover 50%}
+ .make .vs>div:last-child ol{animation:rise linear both;animation-timeline:view();animation-range:entry 20% entry 100%}
+ @media(min-width:901px){.print .drop{overflow:hidden}.print .drop img{animation:slide linear both;animation-timeline:view();animation-range:entry 0% cover 50%}}
+ .toron .big{animation:breathe 7s ease-in-out infinite alternate}
+ .print .win img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 55%}.print .win{overflow:hidden}
+ .path li{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+}}
