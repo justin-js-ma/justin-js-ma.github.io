@@ -165,3 +165,6 @@ main section{scroll-margin-top:0}main h2{font-size:clamp(50px,9.4vw,176px);line-
 
 .why.light .text{color:#000}.who{padding-top:clamp(56px,7vw,120px)}
 .jobs .also{margin-top:12px}
+.hero h1 span{white-space:nowrap}
+.make .vs>div{display:flex;flex-direction:column}.make .vs figure{margin-top:auto;padding-top:clamp(28px,3vw,52px)}.make .vs figure img{width:100%}.make .vs figcaption{font-size:clamp(18px,1.55vw,24px)}
+@media(max-width:900px){.hero h1{font-size:min(19.6vw,160px)}}
