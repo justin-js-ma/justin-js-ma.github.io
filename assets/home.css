@@ -74,7 +74,7 @@ h1{font-size:min(10.2vw,20vh,188px);line-height:.88}h1 span{display:block}
 footer{display:flex;flex-wrap:wrap;gap:8px 26px;padding-block:28px;font-size:16px}footer span{margin-left:auto;color:#c4c4c4}
 
 @media(max-width:900px){
- nav{gap:0 20px;padding-top:6px}nav a:first-child{width:100%;padding-bottom:0}
+ nav{gap:0 clamp(8px,2.6vw,22px);padding-top:6px;font-size:16px}nav a:first-child{width:100%;padding-bottom:0}
  .hero{height:auto;max-height:none}.view{display:block;margin:0;overflow:visible}
  .say{width:auto;padding-top:20px}h1{font-size:min(21.5vw,160px)}
  .stage{position:relative;inset:auto;height:min(106vw,760px);margin-top:12px}
@@ -162,3 +162,5 @@ main section{scroll-margin-top:0}main h2{font-size:clamp(50px,9.4vw,176px);line-
 .art-how{margin-top:26px;font-size:16px;line-height:1.55}.art-how summary{cursor:pointer;font-weight:700;padding:10px 0;text-decoration:underline;text-underline-offset:.25em;width:fit-content}.art-how summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}.art-how p{margin-top:8px;color:#d6d6d6;max-width:42em}
 .follow{max-width:none}.lost{min-height:78svh}.lost .go{margin-bottom:60px}
 @media(max-width:900px){.story{grid-template-columns:minmax(0,1fr)}.jobs li,.facts div{grid-template-columns:minmax(0,1fr)}.facts{gap:20px}.when{padding:0}.work,.work.tall,.work:nth-of-type(even){grid-template-columns:minmax(0,1fr);padding:0}.work:nth-of-type(even) .art-media{order:0}.work .art-body{padding-inline:var(--edge)}.work video{max-height:none}}
+
+.why.light .text{color:#000}.who{padding-top:clamp(56px,7vw,120px)}
