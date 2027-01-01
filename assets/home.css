@@ -174,3 +174,4 @@ main section{scroll-margin-top:0}main h2{font-size:clamp(50px,9.4vw,176px);line-
 .now h2{font-size:clamp(54px,11.6vw,218px);line-height:.88;max-width:7.4em}
 .now .text{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 5vw;margin-top:clamp(36px,5vw,80px);font-size:clamp(20px,1.9vw,29px);line-height:1.32;font-weight:500}.now .text p+p{margin:0}
 @media(max-width:900px){.why .jump{grid-template-columns:repeat(2,minmax(0,1fr))}.now .text{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.say h1{font-size:clamp(40px,15.2vw,132px)}}
